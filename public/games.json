@@ -5,7 +5,12 @@
       "title": "Meccha Chameleon",
       "description": "A colorful 3D hide-and-seek party game with maps, roles, bots, and custom paint options.",
       "category": "party",
-      "tags": ["chameleon", "hide and seek", "3d", "party"],
+      "tags": [
+        "chameleon",
+        "hide and seek",
+        "3d",
+        "party"
+      ],
       "theme": "chameleon",
       "symbol": "め",
       "path": "./games/meccha-chameleon/index.html",
@@ -17,7 +22,11 @@
       "title": "Sonic Afterimage",
       "description": "A Sonic-inspired platform adventure with zones, bosses, hazards, cutscenes, and save systems.",
       "category": "platformer",
-      "tags": ["sonic", "platformer", "adventure"],
+      "tags": [
+        "sonic",
+        "platformer",
+        "adventure"
+      ],
       "theme": "sonic",
       "symbol": "S",
       "path": "./games/sonic-afterimage/index.html",
@@ -29,7 +38,12 @@
       "title": "Wunderkart DX",
       "description": "A 3D kart racer with tracks, vehicles, ghost data, and multiplayer systems.",
       "category": "racing",
-      "tags": ["kart", "racing", "3d", "ghosts"],
+      "tags": [
+        "kart",
+        "racing",
+        "3d",
+        "ghosts"
+      ],
       "theme": "kart",
       "symbol": "🏁",
       "path": "./games/wunderkart-dx/index.html",
@@ -41,12 +55,64 @@
       "title": "Bopimo Web Builds",
       "description": "A collection of browser builds, prototypes, and experimental Bopimo clients.",
       "category": "collection",
-      "tags": ["bopimo", "browser builds", "prototypes"],
+      "tags": [
+        "bopimo",
+        "browser builds",
+        "prototypes"
+      ],
       "theme": "bopimo",
       "symbol": "B",
       "path": "./games/bopimo-web-builds/index.html",
       "source": "https://github.com/tenslant44/BopimoWebBuilds",
       "status": "SOURCE LINK"
+    },
+    {
+      "id": "moto-x3m",
+      "title": "Moto X3M",
+      "description": "The original Moto X3M bike stunt game. Patched local Flash build.",
+      "category": "racing",
+      "tags": [
+        "moto x3m",
+        "motorbike",
+        "stunts",
+        "flash",
+        "ruffle"
+      ],
+      "symbol": "🏍️",
+      "path": "./ruffle/player.html?movie=../games/moto-x3m/moto-x3m-fixed.swf",
+      "status": "LOCAL FLASH"
+    },
+    {
+      "id": "moto-x3m-2",
+      "title": "Moto X3M 2",
+      "description": "The second Moto X3M bike stunt game. Patched local Flash build.",
+      "category": "racing",
+      "tags": [
+        "moto x3m 2",
+        "motorbike",
+        "stunts",
+        "flash",
+        "ruffle"
+      ],
+      "symbol": "🏍️",
+      "path": "./ruffle/player.html?movie=../games/moto-x3m/moto-x3m-2-fixed.swf",
+      "status": "LOCAL FLASH"
+    },
+    {
+      "id": "moto-x3m-3",
+      "title": "Moto X3M 3",
+      "description": "The third Moto X3M bike stunt game. Patched local Flash build.",
+      "category": "racing",
+      "tags": [
+        "moto x3m 3",
+        "motorbike",
+        "stunts",
+        "flash",
+        "ruffle"
+      ],
+      "symbol": "🏍️",
+      "path": "./ruffle/player.html?movie=../games/moto-x3m/moto-x3m-3-fixed.swf",
+      "status": "LOCAL FLASH"
     }
   ]
 }
