@@ -179,22 +179,6 @@
       "symbol": "🏍️",
       "path": "public/ruffle/player.html?movie=../games/moto-x3m/moto-x3m-3-fixed.swf",
       "status": "LOCAL FLASH"
-    },
-    {
-      "id": "escape-road",
-      "title": "Escape Road",
-      "description": "A browser-based 3D driving and police-chase game by AZ Games.",
-      "category": "racing",
-      "tags": [
-        "driving",
-        "cars",
-        "3d",
-        "arcade",
-        "escape road"
-      ],
-      "symbol": "🚗",
-      "path": "https://www.crazygames.com/game/escape-road-asm",
-      "status": "ONLINE"
     }
   ]
 }
