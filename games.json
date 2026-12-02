@@ -131,6 +131,54 @@
       "path": "games/ROBLOX/index.html",
       "status": "AVAILABLE",
       "thumbnail": "games/ROBLOX/8c1y6l2d7knc1.jfif"
+    },
+    {
+      "id": "moto-x3m",
+      "title": "Moto X3M",
+      "description": "The original Moto X3M bike stunt game. Patched local Flash build.",
+      "category": "racing",
+      "tags": [
+        "moto x3m",
+        "motorbike",
+        "stunts",
+        "flash",
+        "ruffle"
+      ],
+      "symbol": "🏍️",
+      "path": "public/ruffle/player.html?movie=../games/moto-x3m/moto-x3m-fixed.swf",
+      "status": "LOCAL FLASH"
+    },
+    {
+      "id": "moto-x3m-2",
+      "title": "Moto X3M 2",
+      "description": "The second Moto X3M bike stunt game. Patched local Flash build.",
+      "category": "racing",
+      "tags": [
+        "moto x3m 2",
+        "motorbike",
+        "stunts",
+        "flash",
+        "ruffle"
+      ],
+      "symbol": "🏍️",
+      "path": "public/ruffle/player.html?movie=../games/moto-x3m/moto-x3m-2-fixed.swf",
+      "status": "LOCAL FLASH"
+    },
+    {
+      "id": "moto-x3m-3",
+      "title": "Moto X3M 3",
+      "description": "The third Moto X3M bike stunt game. Patched local Flash build.",
+      "category": "racing",
+      "tags": [
+        "moto x3m 3",
+        "motorbike",
+        "stunts",
+        "flash",
+        "ruffle"
+      ],
+      "symbol": "🏍️",
+      "path": "public/ruffle/player.html?movie=../games/moto-x3m/moto-x3m-3-fixed.swf",
+      "status": "LOCAL FLASH"
     }
   ]
 }
