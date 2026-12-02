@@ -161,6 +161,24 @@
       "symbol": "♟",
       "path": "./ruffle/player.html?movie=../games/chess/for-the-thinkers.swf",
       "status": "LOCAL FLASH"
+    },
+    {
+      "id": "sonic-3-air",
+      "title": "Sonic 3 A.I.R.",
+      "description": "A browser build of Sonic 3 A.I.R. Bring your own Sonic 3 & Knuckles ROM file to play.",
+      "category": "platformer",
+      "tags": [
+        "sonic",
+        "sonic 3",
+        "sonic 3 and knuckles",
+        "platformer",
+        "retro",
+        "wasm"
+      ],
+      "symbol": "S",
+      "theme": "sonic",
+      "path": "./games/sonic-3-air/index.html",
+      "status": "LOCAL WEB BUILD"
     }
   ]
 }
