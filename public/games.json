@@ -113,6 +113,54 @@
       "symbol": "🏍️",
       "path": "./ruffle/player.html?movie=../games/moto-x3m/moto-x3m-3-fixed.swf",
       "status": "LOCAL FLASH"
+    },
+    {
+      "id": "axifer-billiards",
+      "title": "Axifer Billiards",
+      "description": "A billiards game from the Marsmoon queue. Local Flash build.",
+      "category": "sports",
+      "tags": [
+        "billiards",
+        "pool",
+        "sports",
+        "flash",
+        "ruffle"
+      ],
+      "symbol": "🎱",
+      "path": "./ruffle/player.html?movie=../games/billiards/axifer-billiards.swf",
+      "status": "LOCAL FLASH"
+    },
+    {
+      "id": "billiards",
+      "title": "Billiards",
+      "description": "A classic billiards game. Local Flash build.",
+      "category": "sports",
+      "tags": [
+        "billiards",
+        "pool",
+        "sports",
+        "flash",
+        "ruffle"
+      ],
+      "symbol": "🎱",
+      "path": "./ruffle/player.html?movie=../games/billiards/billiards.swf",
+      "status": "LOCAL FLASH"
+    },
+    {
+      "id": "for-the-thinkers",
+      "title": "For the Thinkers",
+      "description": "A chess game from the Marsmoon queue. Local Flash build.",
+      "category": "puzzle",
+      "tags": [
+        "chess",
+        "board game",
+        "strategy",
+        "flash",
+        "ruffle"
+      ],
+      "symbol": "♟",
+      "path": "./ruffle/player.html?movie=../games/chess/for-the-thinkers.swf",
+      "status": "LOCAL FLASH"
     }
   ]
 }
